@@ -1,0 +1,1 @@
+﻿ALTER TABLE Courses ADD InstructorEmail NVARCHAR(150);

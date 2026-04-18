@@ -1,0 +1,6 @@
+﻿CREATE TABLE [dbo].[SiteVisitors] (
+    [Id] INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    [IPAddress] NVARCHAR(50) NULL,
+    [PageVisited] NVARCHAR(100) NULL,
+    [VisitDate] DATETIME DEFAULT GETDATE()
+);
